@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>एकच प्याला</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Noto Sans Devanagari", sans-serif;
+      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+      color: #212529;
+      line-height: 1.7;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      padding: 60px 50px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      text-align: center;
+      color: #d63384;
+      font-size: 2.5rem;
+      font-weight: 600;
+      margin-bottom: 50px;
+      position: relative;
+    }
+
+    h1::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 3px;
+      background: linear-gradient(90deg, #d63384, #fd7e14);
+      border-radius: 2px;
+    }
+
+    .emoji-icon {
+      display: inline-block;
+      font-size: 2rem;
+      margin: 0 10px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .stanza {
+      margin-bottom: 35px;
+      padding: 30px;
+      background: #f8f9fa;
+      border-left: 4px solid #fd7e14;
+      border-radius: 8px;
+      font-size: 1.25rem;
+      font-weight: 400;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .stanza:hover {
+      background: #fff3cd;
+      border-left-color: #d63384;
+      transform: translateX(5px);
+    }
+
+    .stanza-icon {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 1.5rem;
+      opacity: 0.3;
+    }
+
+    .highlight {
+      color: #d63384;
+      font-weight: 600;
+    }
+
+    .author {
+      text-align: center;
+      margin-top: 60px;
+      padding: 20px;
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+      border-radius: 8px;
+      font-size: 1.1rem;
+      color: #6c757d;
+      font-weight: 500;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 768px) {
+      body {
+        padding: 20px 15px;
+      }
+
+      .container {
+        padding: 40px 30px;
+      }
+
+      h1 {
+        font-size: 2rem;
+        margin-bottom: 40px;
+      }
+
+      .emoji-icon {
+        font-size: 1.5rem;
+      }
+
+      .stanza {
+        font-size: 1.1rem;
+        padding: 25px 20px;
+        margin-bottom: 25px;
+      }
+
+      .stanza:hover {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 1.7rem;
+      }
+
+      .emoji-icon {
+        font-size: 1.2rem;
+        margin: 0 5px;
+      }
+
+      .stanza {
+        font-size: 1rem;
+        padding: 20px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>
+      <span class="emoji-icon">🍷</span>
+      एकच प्याला
+      <span class="emoji-icon">🍷</span>
+    </h1>
+    
+    <div class="stanza">
+      <span class="stanza-icon">🍺</span>
+      <span class="highlight">एकच प्याला</span> — जो प्याला तो ग्याला.
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-icon">🔢</span>
+      एक–एक म्हणता झाले अमाप,<br>
+      शुद्ध हरपली अन झाला सुमाट.
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-icon">🌅</span>
+      उठून म्हणतो अ सकाळ झाली!<br>
+      चंद्र कुठे दिसेना, अन सूर्य आला भाळी.
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-icon">💭</span>
+      मग त्याला आठवण झाली —<br>
+      रात्रीची बैठक तर अर्धीच राहिली.
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-icon">💡</span>
+      ज्ञानाचा मग प्रकाशात पडला,<br>
+      <span class="highlight">"अर्धी कामे सोडू नयेत"</span><br>
+      म्हणून मग परत प्यायला बसला.
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-icon">🎭</span>
+      <span class="highlight">एकाच प्याला</span> — जो संपत तर नाही,<br>
+      पण संपवतो हे नक्की…
+    </div>
+
+    <div class="author">© 2025 WFS(Words From Soul) ✍️</div>
+  </div>
+</body>
+</html>
